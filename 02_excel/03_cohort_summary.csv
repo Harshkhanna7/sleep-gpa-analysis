@@ -1,0 +1,6 @@
+cohort_code,university,n,avg_gpa_change,avg_sleep_hours,avg_variability,avg_prior_gpa,pct_under_6h
+lac1,Carnegie Mellon University,116,-0.0224,6.564,0.2427,3.3366,0.1897
+lac2,Carnegie Mellon University,69,-0.0017,6.3972,0.4731,3.5103,0.3188
+nh,University of Notre Dame,139,0.027,6.451,0.1925,3.6379,0.2878
+uw1,University of Washington,117,0.0192,6.8664,0.3088,3.5038,0.1111
+uw2,University of Washington,129,-0.0564,6.8672,0.1986,3.3688,0.1163

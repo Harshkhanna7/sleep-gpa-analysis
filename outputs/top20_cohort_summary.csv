@@ -1,0 +1,6 @@
+cohort_code,n_top20,mean_gpa_change,mean_variability,mean_sleep_hours,mean_prior_gpa
+lac1,23,0.648,0.407,6.413,2.636
+lac2,14,0.557,0.322,6.496,2.899
+nh,28,0.32,0.206,6.479,3.355
+uw1,23,0.518,0.303,6.789,3.065
+uw2,26,0.443,0.249,6.914,3.073

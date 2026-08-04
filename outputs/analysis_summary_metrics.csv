@@ -1,0 +1,15 @@
+metric,value
+n_original,634.0
+n_after_filter,570.0
+n_top20,114.0
+ols_std_beta_variability,-0.03359700672082314
+ols_std_beta_duration,0.03842790908221468
+ols_std_beta_prior_gpa,-0.13802062776968202
+ols_R2,0.14007576181391324
+mixed_std_beta_variability,-0.03694589008837804
+mixed_std_beta_duration,0.049675832815608986
+mixed_std_beta_prior_gpa,-0.15698473450271366
+mixed_p_variability,0.016043905708018516
+mixed_p_duration,0.0012779216348772872
+mixed_cohort_variance,0.00630710683196801
+mixed_residual_variance,0.11682418513843087
