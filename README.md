@@ -92,4 +92,4 @@ More plots (consistency scatter, cohort comparison, top-20 profile) are in `resu
 
 ---
 
-MIT License
+
